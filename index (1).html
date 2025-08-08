@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haki de One Piece</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Os Hakis de One Piece</h1>
+        <p>Clique nos ícones para descobrir mais...</p>
+    </header>
+    <main>
+        <section class="haki" onclick="mostrarDescricao('armamento')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Black_circle.svg" alt="Haki do Armamento">
+            <h2>Haki do Armamento</h2>
+        </section>
+        <section class="haki" onclick="mostrarDescricao('observacao')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Eye_font_awesome.svg" alt="Haki da Observação">
+            <h2>Haki da Observação</h2>
+        </section>
+        <section class="haki" onclick="mostrarDescricao('conquistador')">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Crown_font_awesome.svg" alt="Haki do Conquistador">
+            <h2>Haki do Conquistador</h2>
+        </section>
+        <div id="descricao"></div>
+
+        <button onclick="mostrarSegredo()">Descobrir o Segredo</button>
+        <div id="segredo" class="segredo">Você desbloqueou o segredo: existe um nível avançado de cada Haki...</div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Pela glória dos mares e do código.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

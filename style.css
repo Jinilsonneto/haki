@@ -1,0 +1,58 @@
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+header {
+    background-color: #222;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+main {
+    margin-top: 30px;
+}
+
+.haki {
+    display: inline-block;
+    margin: 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.haki img {
+    width: 100px;
+    height: 100px;
+}
+
+.haki:hover {
+    transform: scale(1.1);
+}
+
+#descricao {
+    margin-top: 20px;
+    font-style: italic;
+}
+
+button {
+    margin-top: 40px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.segredo {
+    margin-top: 20px;
+    display: none;
+    font-weight: bold;
+    color: darkred;
+}
